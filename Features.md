@@ -3,9 +3,9 @@ Completed
 * Ifs/switch
 * try/catch/finally
 * for/while/dowhile
-* parameterized types [ List<Pambos> -> List<a> ]
-* Mixin interfaces [ Searializeable<Pambos> -> Serializeable<a> ]
-* Class names [ + contructors ]]
+* parameterized types [ List<YourClass> -> List<a> ]
+* Mixin interfaces [ Searializeable<YourClass> -> Compareable<a> ]
+* Class names [ + constructors ]
 * Class local vars
 * Method names
 * Method params
