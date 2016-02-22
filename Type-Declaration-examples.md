@@ -1,1 +1,0 @@
-http://www.programcreek.com/java-api-examples/index.php?api=org.eclipse.jdt.core.dom.TypeDeclaration
