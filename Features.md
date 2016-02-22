@@ -1,9 +1,9 @@
 Completed
 * Arrays
 * If/switch
-* try/catch/finally
-* for/while/dowhile
-* parameterized types - List< YourClass > to List< a >
+* Try/Catch/Finally
+* For/While/Dowhile
+* Parameterized types - List< YourClass > to List< a >
 * Mixin interfaces - Compareable< YourClass > to Compareable< a >
 * Class names + constructors
 * Class local vars
