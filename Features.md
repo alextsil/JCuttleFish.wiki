@@ -11,6 +11,7 @@ Completed
 * Method params
 * Method local variables
 * Treating imports
+* Enum
 
 Todo
 * Interfaces
