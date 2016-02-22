@@ -3,9 +3,9 @@ Completed
 * Ifs/switch
 * try/catch/finally
 * for/while/dowhile
-* parameterized types [ List<YourClass> -> List<a> ]
-* Mixin interfaces (' Compareable<YourClass> -> Compareable<a> )
-* Class names [ + constructors ]
+* parameterized types - List<YourClass> to List<a>
+* Mixin interfaces - Compareable<YourClass> to Compareable<a>
+* Class names + constructors
 * Class local vars
 * Method names
 * Method params
