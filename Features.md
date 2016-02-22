@@ -11,3 +11,8 @@ Completed
 * Method params
 * Method local vars
 * Treating imports
+
+Todo
+* Interfaces
+* Filenames
+* Inheritance
