@@ -4,7 +4,7 @@ Completed
 * Try/Catch/Finally
 * For/While/Dowhile
 * Parameterized types - List< YourClass > to List< a >
-* Mixin interfaces - Compareable< YourClass > to Compareable< a >
+* Mixin interfaces - Comparable< YourClass > to Comparable< a >
 * Class names + constructors
 * Class local vars
 * Method names
