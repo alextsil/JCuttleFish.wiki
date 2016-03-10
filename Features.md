@@ -13,7 +13,7 @@ Completed
 * Treating imports
 * Interfaces (1 hierarchy level tested only)
 * Enum (Won't do because Enum implements Serializeable)
+* Filenames
 
 Todo
-* Filenames
 * Inheritance
