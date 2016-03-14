@@ -11,9 +11,7 @@ Completed
 * Method params
 * Method local variables
 * Treating imports
-* Interfaces (1 hierarchy level tested only)
+* Interfaces (1 hierarchy level tested)
 * Enum (Won't do because Enum implements Serializeable)
 * Filenames
-
-Todo
-* Inheritance
+* Inheritance (1 hierarchy level tested)
